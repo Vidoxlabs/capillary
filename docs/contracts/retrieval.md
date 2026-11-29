@@ -74,7 +74,7 @@ unknown and is never filled in from elsewhere. Omission reasons are closed:
 - **Truncation is declared.** `shortened` with carried and cut sizes — never a quiet cut.
 - **Omissions are declared.** An item that did not fit is listed with its reason, not
   dropped.
-- **Budgets are part of the answer.** The defaults are the family baseline — 28,000
+- **Budgets are part of the answer.** The defaults are the shared baseline — 28,000
   characters across the packet, 12,000 per item, the shape the first consumer (bloom's
   team packets) proved. Caller budgets win where stated.
 
