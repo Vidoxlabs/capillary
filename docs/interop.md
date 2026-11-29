@@ -17,7 +17,7 @@ already promises the behavior capillary's contract encodes:
 
 When capillary's service ships, Bloom's source catalog is its front: the files a team
 shares and the packets specialists receive obey the budgets and honesty rules here. The
-family baseline budgets (28,000 across a packet, 12,000 per item) are the defaults
+shared baseline budgets (28,000 across a packet, 12,000 per item) are the defaults
 Bloom's own packet shapes proved.
 
 ## With Seed

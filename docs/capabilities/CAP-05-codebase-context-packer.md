@@ -122,7 +122,7 @@ By separating pure selection, ordering, budgeting, and rendering inside `capilla
 - Template scripting languages, conditionals, loops, or helper function execution in custom templates.
 - Writing files or altering repository state during pack operations.
 
-## Family rules and conflicts
+## Shared rules and conflicts
 
 - **Pure library boundary**: `capillary` never imports `drosera`, `myosotis`, `aestivation`, or `bloom`, and performs no disk or subprocess I/O. Filesystem walking and read-only `git` invocation live in `bloom`; tool faces, skills, and recipes live in `drosera`; schema grammar lives in `seed`; behavioral probes live in `trellis`.
 - **Zero runtime dependencies**: Globs, ignore matching, binary sniffing, format-aware parsing, token estimation, and template substitution are implemented with Node built-ins only.

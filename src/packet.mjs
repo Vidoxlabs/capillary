@@ -32,7 +32,7 @@ function unknownIndex(unknownSources) {
 }
 
 /**
- * The family baseline budgets, proved by the first consumer's team packets:
+ * The shared baseline budgets, proved by the first consumer's team packets:
  * 28,000 characters across a packet, 12,000 per item. Caller budgets win.
  */
 export const BLOOM_BASELINE = Object.freeze({
