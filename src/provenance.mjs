@@ -3,7 +3,7 @@
 export const DIGEST_PATTERN = /^[0-9a-f]{64}$/;
 
 export const ORIGIN_CLASSES = new Set([
-  'url', 'repository', 'text', 'workspace-file', 'run-artifact',
+  'url', 'repository', 'text', 'workspace-file', 'run-artifact', 'memory',
 ]);
 
 const EVIDENCE_CLASSES = [

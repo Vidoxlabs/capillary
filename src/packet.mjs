@@ -7,6 +7,11 @@ export class PacketError extends Error {};
 /** Why an item was left out of a packet. Closed: a new reason is a contract decision. */
 export const OMISSION_REASONS = ['out-of-budget', 'unknown-source'];
 
+/** Closed memory kinds preserved when a memory-backed item enters a context packet. */
+export const MEMORY_KINDS = Object.freeze([
+  'organizational', 'personal-consented', 'active-thread', 'unconfirmed',
+]);
+
 function itemIdentity(item, index) {
   if (item === null || typeof item !== 'object') {
     throw new PacketError(`Item ${index} must be an object.`);
@@ -55,7 +60,18 @@ function validatedItem(item, index) {
   if (typeof text !== 'string' || text.length === 0) {
     throw new PacketError(`Item ${index} needs non-empty text; a nothing excerpt is not context.`);
   }
-  return { id, sourceId, sourceDigest, text, ...rankingDimensions(item, index) };
+  const hasMemoryKind = Object.hasOwn(item, 'memoryKind') && item.memoryKind !== undefined;
+  if (hasMemoryKind && !MEMORY_KINDS.includes(item.memoryKind)) {
+    throw new PacketError(`Item ${index} memoryKind must be one of ${MEMORY_KINDS.join(', ')}.`);
+  }
+  return {
+    id,
+    sourceId,
+    sourceDigest,
+    text,
+    ...rankingDimensions(item, index),
+    ...(hasMemoryKind ? { memoryKind: item.memoryKind } : {}),
+  };
 }
 
 /**
@@ -126,6 +142,7 @@ export function buildContextPacket({
       sourceDigest: item.sourceDigest,
       relevance: item.relevance,
       recency: item.recency,
+      ...(item.memoryKind === undefined ? {} : { memoryKind: item.memoryKind }),
       text: item.text.slice(0, carried),
       shortened: carried < item.text.length,
       carried,
