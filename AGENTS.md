@@ -9,7 +9,7 @@ Capillary is a public repository. Everything committed here can be read by anyon
 1. `docs/charter.md` — what capillary is for, and its non-goals.
 2. `docs/architecture.md` — sources, index, packets, relations.
 3. `docs/contracts/` — the two contracts: bounded retrieval and context relations.
-4. `docs/family.md` — the botanic naming line, and why it exists.
+4. `docs/systems.md` — the botanic naming line, and why it exists.
 5. The seed repository's `docs/lexicon.md` for generalized terminology rules.
 6. `docs/capabilities/`: capability ledger (`index.json`) and lead capability specifications.
 
@@ -39,8 +39,8 @@ declares what it did.
 - No credentials, tokens, account names, personal handles, hostnames, IP addresses,
   port numbers, container names, cluster names, or network topologies in any committed file.
 - No binary assets.
-- No invented product names. The family is `seed`, `capillary`, `myosotis`,
-  `aestivation`, `drosera`, `trellis`, and `bloom`, per `docs/family.md`.
+- No invented product names. The systems are `seed`, `capillary`, `myosotis`,
+  `aestivation`, `drosera`, `trellis`, and `bloom`, per `docs/systems.md`.
 - Runtime dependencies: none. A dependency proposal is an architecture decision first.
 
 ## Verification cycle
@@ -59,7 +59,7 @@ contract that owns the behavior being changed.
 
 ## Stay in this province
 
-This repository is context retrieval: provenance records, bounded packets, and relations. It is a peer. Seed is the floor beneath it. Myosotis, aestivation, and drosera are the other peers. Bloom is the only composer above. Trellis is outside the call path. This task does not edit them. It does not keep memory, judge a plan, pack tools, probe the family, or draw the workspace.
+This repository is context retrieval: provenance records, bounded packets, and relations. It is a peer. Seed is the floor beneath it. Myosotis, aestivation, and drosera are the other peers. Bloom is the only composer above. Trellis is outside the call path. This task does not edit them. It does not keep memory, judge a plan, pack tools, probe the systems, or draw the workspace.
 
 A packet declares truncation and omission. An unknown source stays unknown. Do not fill a gap from another repository.
 
@@ -74,9 +74,9 @@ A packet declares truncation and omission. An unknown source stays unknown. Do n
 | Tool faces, skills, hooks, cookbooks | `drosera` |
 | Probes over those libraries | `trellis` |
 | The team workspace a person opens | `bloom` |
-| Family documentation, synced from every public repository | `docs` |
+| Shared documentation, synced from every public repository | `docs` |
 
-The naming law is `docs/family.md`. `videsign` remains the design canon.
+The naming law is `docs/systems.md`. `videsign` remains the design canon.
 
 ## Skills
 
@@ -84,11 +84,11 @@ This file is the working method. A skill adds instructions and grants nothing. D
 
 ## Agents
 
-One working method lives here. Do not add a roster, and do not edit a sibling from this checkout.
+One working method lives here. Do not add a roster, and do not edit another system from this checkout.
 
 ## References
 
-Read in this order: `docs/charter.md`, `docs/architecture.md`, `docs/contracts/`, `docs/family.md`, `docs/interop.md`, then `src/`. Code and `npm test` win over a stale sentence.
+Read in this order: `docs/charter.md`, `docs/architecture.md`, `docs/contracts/`, `docs/systems.md`, `docs/interop.md`, then `src/`. Code and `npm test` win over a stale sentence.
 
 ## Cookbook
 

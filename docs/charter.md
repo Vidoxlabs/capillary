@@ -7,7 +7,7 @@ excerpts bounded by stated budgets, and relations between context items that sta
 and inspectable — so a conversation, a run, or a reviewer can always ask *where did this
 context come from, what was it, and what was cut*.
 
-Capillary is the context-retrieval member of the botanic family: the fine-channel system
+Capillary is the context-retrieval system of the botanic stack: the fine-channel system
 that lifts context to the workspace that needs it. Where bloom is the opened team
 workspace and seed is the growth layer beneath it, capillary decides nothing — it
 retrieves, bounds, and organizes.
@@ -42,4 +42,4 @@ retrieves, bounds, and organizes.
 The first consumers already proved the operating shape: a team's evidence budget lands
 whole, bounded excerpts per file with an honest "shortened" marker on the ones that were
 cut. Those numbers (28,000 characters across a packet, 12,000 per item) are capillary's
-family baseline defaults; a caller's budgets, where stated, always win.
+shared baseline defaults; a caller's budgets, where stated, always win.

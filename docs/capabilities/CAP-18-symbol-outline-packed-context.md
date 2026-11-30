@@ -67,7 +67,7 @@ Adding a zero-dependency symbol outline extractor inside `capillary` keeps packe
 - Cross-file type resolution, semantic symbol linking, or code indexing.
 - Filesystem traversal inside `capillary`.
 
-## Family rules and conflicts
+## Shared rules and conflicts
 
 - **Zero runtime dependencies**: Outlines are parsed solely with zero-dependency JavaScript in `capillary`.
 - **Unknown stays unknown**: Unsupported file extensions and malformed files never masquerade as empty outlines.
