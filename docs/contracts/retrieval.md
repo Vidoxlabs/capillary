@@ -15,8 +15,8 @@ A source is admitted to the corpus with:
 | `id` | stable, non-empty identifier within the corpus |
 | `title` | human-readable name |
 | `digest` | 64-hex SHA-256 of the recorded content |
-| `origin` | one of `url`, `repository`, `text`, `workspace-file`, `run-artifact` |
-| `originRef` | the address inside its origin class: the URL, the repository path, the pasted-text label, the workspace path, the producing run and artifact |
+| `origin` | one of `url`, `repository`, `text`, `workspace-file`, `run-artifact`, `memory` |
+| `originRef` | the address inside its origin class: the URL, the repository path, the pasted-text label, the workspace path, the producing run and artifact, or the memory scope/id |
 | `evidenceClass` | what kind of claim the source carries. One of `operator-intent`, `operator-constraint`, `model-proposal`, `model-analysis`, `tool-observation`, `verified-outcome`, `unverified-claim`, `system-metadata` |
 | `confidence` | how directly the claim is grounded. One of `direct-operator`, `direct-tool`, `model-with-evidence`, `model-unverified`, `historical-summary`, `derived` |
 
@@ -52,6 +52,7 @@ A packet answers one retrieval with bounded honesty:
       id, sourceId, sourceDigest,
       relevance,       // the ranker's number, or null
       recency,         // the source's last change, epoch ms, or null
+      memoryKind?,     // optional closed memory kind when backed by a memory store
       text,            // the excerpt actually carried
       shortened,       // true when cut
       carried,         // characters admitted from this item
@@ -215,6 +216,8 @@ The builder admits items in the order given, taking `min(perItemBudget, remainin
 characters per item. Same inputs, same packet: retrieval shaping is pure and testable.
 
 ## Changes
+
+- `Unreleased` (`CAP-11.2`) — adds `'memory'` to `ORIGIN_CLASSES`, exports `MEMORY_KINDS`, and preserves validated optional `memoryKind` on admitted packet items (`organizational`, `personal-consented`, `active-thread`, `unconfirmed`). Unknown values throw `PacketError`. Additive: items without `memoryKind` retain their exact existing shape.
 
 - `1.3.0` adds `readThread`, `listRecent`, `contextBrief`, `traceSource`, and
   `THREAD_MESSAGE_CEILING` in one commit, so the set takes one minor bump. They are

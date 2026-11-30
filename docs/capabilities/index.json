@@ -121,27 +121,29 @@
     {
       "id": "CAP-11",
       "role": "touches",
-      "status": "proposed",
-      "claim": "planned",
+      "status": "in-progress",
+      "claim": "implemented",
       "spec": "myosotis/docs/capabilities/CAP-11-memory-integration.md",
       "slices": [
         {
           "id": "CAP-11.2",
           "title": "Epoch-guarded packet integration with typed memory kinds and provenance",
           "milestone": "M3",
-          "status": "proposed"
+          "status": "implemented"
         }
       ],
       "toolIds": [],
       "contracts": [
         "docs/contracts/retrieval.md"
       ],
-      "tests": [],
+      "tests": [
+        "test/memory-mapping.test.mjs"
+      ],
       "prs": [],
       "commits": [],
       "adr": [],
       "decision": null,
-      "updated": "2026-11-23"
+      "updated": "2026-11-30"
     },
     {
       "id": "CAP-15",
